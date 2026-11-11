@@ -1,7 +1,7 @@
 {
-  "version": "2.0.79",
-  "versionCode": 20079,
-  "url": "https://github.com/coffeedev/hamlogs-si/releases/tag/v2.0.79",
-  "apk": "https://github.com/coffeedev/hamlogs-si/releases/download/v2.0.79/HamLogs-Si-v2.0.79.apk",
-  "sha256": "23273ced4b5d4522dea3ed6550e4bcfa23b790ce4b5d43d5825c56e1af7d8c1d"
+  "version": "2.0.88",
+  "versionCode": 20088,
+  "url": "https://github.com/coffeedev/hamlogs-si/releases/tag/v2.0.88",
+  "apk": "https://github.com/coffeedev/hamlogs-si/releases/download/v2.0.88/HamLogs-Si-v2.0.88.apk",
+  "sha256": "3c1108ae4f399c8dd55361148cedc0a27b28097312bcaa724c8145c1061da2e6"
 }
